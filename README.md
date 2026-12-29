@@ -11,11 +11,11 @@
         I build <strong>embedded vision systems</strong>, <strong>ROS 2 robotic digital twins</strong>, and <strong>edge hardware</strong> engineered to run on real factory floors.
       </p>
       <p>
-        <a href="https://ghassenbrh.github.io" target="_blank"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-f59e0b?style=flat-square&logo=googlechrome&logoColor=08090c" alt="Live Portfolio" /></a>
+        <a href="https://ghassenbrh.me" target="_blank"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-f59e0b?style=flat-square&logo=googlechrome&logoColor=08090c" alt="Live Portfolio" /></a>
         <a href="https://www.linkedin.com/in/ghassen-brh/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-11141b?style=flat-square&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
         <a href="mailto:ghassenbenrhouma00@gmail.com"><img src="https://img.shields.io/badge/EMAIL-11141b?style=flat-square&logo=gmail&logoColor=f59e0b" alt="Email" /></a>
-        <a href="https://ghassenbrh.github.io/CV_Ghassen_Ben_Rhouma_ENG.pdf" target="_blank"><img src="https://img.shields.io/badge/CV_(EN)-14b8a6?style=flat-square&logo=readthedocs&logoColor=08090c" alt="CV EN" /></a>
-        <a href="https://ghassenbrh.github.io/CV_Ghassen_Ben_Rhouma_FR.pdf" target="_blank"><img src="https://img.shields.io/badge/CV_(FR)-11141b?style=flat-square&logo=readthedocs&logoColor=ffffff" alt="CV FR" /></a>
+        <a href="https://ghassenbrh.me/CV_Ghassen_Ben_Rhouma_ENG.pdf" target="_blank"><img src="https://img.shields.io/badge/CV_(EN)-14b8a6?style=flat-square&logo=readthedocs&logoColor=08090c" alt="CV EN" /></a>
+        <a href="https://ghassenbrh.me/CV_Ghassen_Ben_Rhouma_FR.pdf" target="_blank"><img src="https://img.shields.io/badge/CV_(FR)-11141b?style=flat-square&logo=readthedocs&logoColor=ffffff" alt="CV FR" /></a>
         <a href="https://www.facebook.com/ghassen.brh" target="_blank"><img src="https://img.shields.io/badge/FACEBOOK-11141b?style=flat-square&logo=facebook&logoColor=60a5fa" alt="Facebook" /></a>
         <a href="https://www.instagram.com/ghassen_brh" target="_blank"><img src="https://img.shields.io/badge/INSTAGRAM-11141b?style=flat-square&logo=instagram&logoColor=f472b6" alt="Instagram" /></a>
       </p>
@@ -108,6 +108,6 @@
 ---
 
 <p align="center">
-  <a href="https://ghassenbrh.github.io"><strong>ghassenbrh.github.io</strong></a> · <code>AR (Native) · FR (C1) · EN (B2+) · ZH (HSK1)</code> · <code>+216 28 109 555</code><br/><br/>
+  <a href="https://ghassenbrh.me"><strong>ghassenbrh.me</strong></a> · <code>AR (Native) · FR (C1) · EN (B2+) · ZH (HSK1)</code> · <code>+216 28 109 555</code><br/><br/>
   <img src="https://komarev.com/ghpvc/?username=ghassenbrh&label=PROFILE+VIEWS&color=f59e0b&style=flat-square" alt="Profile views" />
 </p>
