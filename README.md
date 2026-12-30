@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://ghassenbrh.me">
-  <img src="https://ghassenbrh.me/assets/studio-hero-desk-4k.jpg" alt="Ghassen Ben Rhouma — Embedded AI & Robotics Studio" width="100%" />
+  <img src="./hero-intro.gif" alt="Ghassen Ben Rhouma — Embedded AI & Robotics Studio" width="100%" />
 </a>
 
 <br /><br />
@@ -36,14 +36,14 @@
 
 <table>
   <tr>
-    <td width="27%" align="center" valign="middle">
+    <td width="240" align="center" valign="middle">
       <a href="https://ghassenbrh.me/#about">
-        <img src="https://ghassenbrh.me/Ghassen.jpeg" alt="Ghassen Ben Rhouma" width="100%" />
+        <img src="https://ghassenbrh.me/Ghassen.jpeg" alt="Ghassen Ben Rhouma" width="220" />
       </a>
-      <br />
-      <sub><strong>M.Sc. Industry 4.0</strong> · ENSIT Tunis</sub>
+      <br /><br />
+      <sub><strong>M.Sc. Industry 4.0</strong><br />ENSIT · Tunis</sub>
     </td>
-    <td width="73%" valign="top">
+    <td valign="top">
       <h3>Designing intelligence through physical systems.</h3>
       <p>
         I’m <strong>Ghassen Ben Rhouma</strong>, an Embedded AI, Computer Vision, and Industrial Automation graduate from <strong>ISSAT Mateur</strong> (University of Carthage, Honors <code>15.92/20</code>), currently pursuing a Master’s degree in <strong>Industry 4.0 at ENSIT</strong>.
