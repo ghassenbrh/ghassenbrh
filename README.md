@@ -325,19 +325,19 @@
 <br />
 
 <details open>
-  <summary><sub>01</sub> &nbsp;<strong>Certified SOLIDWORKS Associate (CSWA)</strong> — <em>Dassault Systèmes · ID: C-DXN6AKH72Y</em></summary>
+  <summary><sub>01</sub> &nbsp;<strong>EASA / DGAC Remote Pilot License (UAS A1/A3)</strong> — <em>European Union Aviation Safety Agency · FRA-RP-000000175094</em></summary>
   <br />
   <div align="center">
-    <img src="https://ghassenbrh.me/assets/certs/cswa-solidworks.png" alt="Certified SOLIDWORKS Associate (CSWA)" width="78%" />
+    <img src="https://ghassenbrh.me/assets/certs/easa-a1a3.png" alt="EASA / DGAC Remote Pilot License (UAS A1/A3)" width="78%" />
   </div>
   <br />
 </details>
 
 <details>
-  <summary><sub>02</sub> &nbsp;<strong>EASA / DGAC Remote Pilot License (UAS A1/A3)</strong> — <em>European Union Aviation Safety Agency · FRA-RP-000000175094</em></summary>
+  <summary><sub>02</sub> &nbsp;<strong>Certified SOLIDWORKS Associate (CSWA)</strong> — <em>Dassault Systèmes · ID: C-DXN6AKH72Y</em></summary>
   <br />
   <div align="center">
-    <img src="https://ghassenbrh.me/assets/certs/easa-a1a3.png" alt="EASA / DGAC Remote Pilot License (UAS A1/A3)" width="78%" />
+    <img src="https://ghassenbrh.me/assets/certs/cswa-solidworks.png" alt="Certified SOLIDWORKS Associate (CSWA)" width="78%" />
   </div>
   <br />
 </details>
