@@ -457,6 +457,14 @@
 <br />
 
 <div align="center">
+  <a href="https://ghassenbrh.me/#contact">
+    <img src="./58118.gif" alt="Ghassen Ben Rhouma — Ready to Collaborate" width="100%" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
   <p>
     <strong>Languages:</strong> Arabic (Native) · French (C1) · English (B2+) · Chinese (HSK1)<br />
     <sub>
