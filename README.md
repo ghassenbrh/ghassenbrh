@@ -49,13 +49,13 @@
         I’m <strong>Ghassen Ben Rhouma</strong>, an Embedded AI, Computer Vision, and Industrial Automation graduate from <strong>ISSAT Mateur</strong> (University of Carthage, Honors <code>15.92/20</code>), currently pursuing a Master’s degree in <strong>Industry 4.0 at ENSIT</strong>.
       </p>
       <p>
-        I specialize in connecting deep learning models to physical hardware — from foundation-distilled UAV vision and real-time factory defect inspection on <strong>Raspberry Pi 4 &amp; ESP32-S3</strong> to full 3D <strong>SOLIDWORKS &amp; ROS 2 Jazzy</strong> robotic digital twins.
+        I specialize in connecting deep learning models to physical hardware — from foundation-distilled UAV vision and real-time factory defect inspection on <strong>NVIDIA Jetson, Raspberry Pi 4 &amp; ESP32-S3</strong> to full 3D <strong>SOLIDWORKS &amp; ROS 2</strong> robotic digital twins.
       </p>
       <table>
         <tr>
           <td width="50%">
             <sub>01 /</sub> <strong>Real-Time Edge Vision</strong><br />
-            <sub>YOLOv11 &amp; SAM 2.1 running under 50 ms on RPi 4 &amp; edge GPUs.</sub>
+            <sub>YOLOvx &amp; SAM 2.1 running under 50 ms on NVIDIA Jetson, RPi 4 &amp; edge GPUs.</sub>
           </td>
           <td width="50%">
             <sub>02 /</sub> <strong>ROS 2 Digital Twins</strong><br />
@@ -69,7 +69,7 @@
           </td>
           <td width="50%">
             <sub>04 /</sub> <strong>Honors &amp; Licenses</strong><br />
-            <sub>2× Excellence Awards, CSWA, Stanford ML/DL &amp; EASA A1/A3 Pilot.</sub>
+            <sub>2× Excellence Awards (ISSAT Mateur), B.Sc. EEA &amp; M.Sc. Industry 4.0.</sub>
           </td>
         </tr>
       </table>
@@ -108,8 +108,8 @@
     <td width="68%" valign="middle">
       <sub><code>FEB 2026 – JUN 2026</code> · <code>ENGINEERING CAPSTONE (PFE)</code></sub>
       <h4><sub>02 /</sub> Embedded AI Engineer Intern — AVOCarbon (S.A.M.E Tunisie)</h4>
-      <p>Architected &amp; deployed a real-time YOLOv11 automotive inductor defect inspection station (<strong>~95% mAP</strong>, <strong>&lt;50 ms</strong> on Raspberry Pi 4) linked via UART/JSON to a 30 FPS ESP32-S3 LVGL HMI.</p>
-      <sub><code>YOLOv11</code> · <code>Raspberry Pi 4</code> · <code>ESP32-S3</code> · <code>LVGL</code> · <code>FreeRTOS</code></sub>
+      <p>Architected &amp; deployed a real-time YOLOvx automotive inductor defect inspection station (<strong>~95% mAP</strong>, <strong>&lt;50 ms</strong> on Raspberry Pi 4) linked via UART/JSON to a 30 FPS ESP32-S3 LVGL HMI.</p>
+      <sub><code>YOLOvx</code> · <code>Raspberry Pi 4</code> · <code>ESP32-S3</code> · <code>LVGL</code> · <code>FreeRTOS</code></sub>
     </td>
   </tr>
   <tr>
@@ -170,7 +170,7 @@
     <td width="76%">
       <img src="https://img.shields.io/badge/PyTorch-0d1015?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
       <img src="https://img.shields.io/badge/TensorFlow-0d1015?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" />
-      <img src="https://img.shields.io/badge/OpenCV_%26_YOLOv11-0d1015?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="OpenCV & YOLOv11" />
+      <img src="https://img.shields.io/badge/OpenCV_%26_YOLOvx-0d1015?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="OpenCV & YOLOvx" />
       <img src="https://img.shields.io/badge/NVIDIA_Jetson_%26_CUDA-0d1015?style=for-the-badge&logo=nvidia&logoColor=76B900" alt="NVIDIA Jetson" />
       <img src="https://img.shields.io/badge/SAM_2.1_%26_DINOv2-0d1015?style=for-the-badge&logo=meta&logoColor=38bdf8" alt="Meta SAM 2.1" />
       <img src="https://img.shields.io/badge/ONNX_%26_NCNN-0d1015?style=for-the-badge&logo=onnx&logoColor=14b8a6" alt="ONNX" />
@@ -238,7 +238,7 @@
         <img src="https://raw.githubusercontent.com/ghassenbrh/ECOVision-Coastal-FoundationSeg/main/showcase_media/uav_mahdia_mission_demo.gif" alt="ECOVision 4.0 UAV Segmentation" width="100%" />
       </a>
       <h4><sub>02 /</sub> <a href="https://github.com/ghassenbrh/ECOVision-Coastal-FoundationSeg">ECOVision 4.0 — Coastal FoundationSeg</a></h4>
-      <p>Distilled Meta SAM 2.1 + DINOv2 + YOLO11m-seg into a <strong>5.58 MB</strong> edge student for UAV marine-litter segmentation with a 16-GCP Mahdia drone simulator and WebGPU PWA.</p>
+      <p>Distilled Meta SAM 2.1 + DINOv2 + YOLOvx-seg into a <strong>5.58 MB</strong> edge student for UAV marine-litter segmentation with a 16-GCP Mahdia drone simulator and WebGPU PWA.</p>
       <p>
         <img src="https://img.shields.io/badge/79.5%25_mAP%4050-14b8a6?style=flat-square" alt="mAP" />
         <img src="https://img.shields.io/badge/77.9_FPS_CUDA-f59e0b?style=flat-square" alt="CUDA" />
@@ -253,7 +253,7 @@
         <img src="https://ghassenbrh.me/assets/smart-station-hardware.png" alt="AVOCarbon Smart Optical QC Station" width="100%" />
       </a>
       <h4><sub>03 /</sub> <a href="https://ghassenbrh.me/#projects">Smart Optical QC Station (AVOCarbon PFE)</a></h4>
-      <p>Production-line automotive inductor inspection running YOLOv11 on Raspberry Pi 4 + 12.3 MP HQ Camera, streamed via UART/JSON to a 30 FPS ESP32-S3 LVGL touchscreen.</p>
+      <p>Production-line automotive inductor inspection running YOLOvx on Raspberry Pi 4 + 12.3 MP HQ Camera, streamed via UART/JSON to a 30 FPS ESP32-S3 LVGL touchscreen.</p>
       <p>
         <img src="https://img.shields.io/badge/~95%25_mAP-14b8a6?style=flat-square" alt="mAP" />
         <img src="https://img.shields.io/badge/%3C50ms_Latency-f59e0b?style=flat-square" alt="Latency" />
@@ -268,7 +268,7 @@
       <h4><sub>04 /</sub> More Robotics &amp; Edge Systems</h4>
       <ul>
         <li><strong>myCobot 280 Digital Twin</strong> — ROS 2, Xacro/DAE, RViz &amp; Gazebo</li>
-        <li><strong>7-Class Factory PPE Vision</strong> — Real-time YOLOv11 industrial safety</li>
+        <li><strong>7-Class Factory PPE Vision</strong> — Real-time YOLOvx industrial safety</li>
         <li><strong>Custom 6-DOF Cobot Arm</strong> — From-scratch SOLIDWORKS + ROS 2</li>
         <li><strong>AI-Assisted Smart Irrigation</strong> — Autonomous sensor-fusion IoT</li>
       </ul>
@@ -318,7 +318,7 @@
 
 <br />
 
-### Verified Licenses &amp; Certificates Archive (11 Verified — Click Any Row to Inspect)
+### Verified Licenses &amp; Certificates Archive (13 Verified — Click Any Row to Inspect)
 
 <sub>Click any certificate below to inspect it full-size, or <a href="https://ghassenbrh.me/#honors"><strong>browse the interactive accordion on ghassenbrh.me ↗</strong></a></sub>
 
@@ -370,16 +370,25 @@
 </details>
 
 <details>
-  <summary><sub>06</sub> &nbsp;<strong>Automating Image Processing &amp; Computer Vision</strong> — <em>MathWorks · MATLAB &amp; Simulink</em></summary>
+  <summary><sub>06</sub> &nbsp;<strong>Image Processing for Engineering and Science Specialization</strong> — <em>MathWorks · MATLAB &amp; Simulink (Coursera Specialization)</em></summary>
   <br />
   <div align="center">
-    <img src="https://ghassenbrh.me/assets/certs/mathworks-vision.png" alt="Automating Image Processing & Computer Vision" width="78%" />
+    <img src="https://ghassenbrh.me/assets/certs/mathworks-image-processing.png" alt="Image Processing for Engineering and Science Specialization" width="78%" />
   </div>
   <br />
 </details>
 
 <details>
-  <summary><sub>07</sub> &nbsp;<strong>Industry 4.0 Smart Manufacturing</strong> — <em>United Nations Industrial Development Organization (UNIDO)</em></summary>
+  <summary><sub>07</sub> &nbsp;<strong>Google AI Essentials Specialization</strong> — <em>Google · Coursera · ID: E8Q0LV60VUJV</em></summary>
+  <br />
+  <div align="center">
+    <img src="https://ghassenbrh.me/assets/certs/google-ai.png" alt="Google AI Essentials Specialization" width="78%" />
+  </div>
+  <br />
+</details>
+
+<details>
+  <summary><sub>08</sub> &nbsp;<strong>Industry 4.0 Smart Manufacturing</strong> — <em>United Nations Industrial Development Organization (UNIDO)</em></summary>
   <br />
   <div align="center">
     <img src="https://ghassenbrh.me/assets/certs/unido-industry40.png" alt="Industry 4.0 Smart Manufacturing — UNIDO" width="78%" />
@@ -388,19 +397,10 @@
 </details>
 
 <details>
-  <summary><sub>08</sub> &nbsp;<strong>Quality Management (ISO 9001:2015 &amp; TQM)</strong> — <em>UNIDO · ID: nHx6XoCst5</em></summary>
+  <summary><sub>09</sub> &nbsp;<strong>Quality Management (ISO 9001:2015 &amp; TQM)</strong> — <em>UNIDO · ID: nHx6XoCst5</em></summary>
   <br />
   <div align="center">
     <img src="https://ghassenbrh.me/assets/certs/unido-quality.png" alt="Quality Management (ISO 9001:2015 & TQM)" width="78%" />
-  </div>
-  <br />
-</details>
-
-<details>
-  <summary><sub>09</sub> &nbsp;<strong>Google AI Essentials Specialization</strong> — <em>Google · Coursera · ID: E8Q0LV60VUJV</em></summary>
-  <br />
-  <div align="center">
-    <img src="https://ghassenbrh.me/assets/certs/google-ai.png" alt="Google AI Essentials Specialization" width="78%" />
   </div>
   <br />
 </details>
@@ -423,10 +423,23 @@
   <br />
 </details>
 
-<br />
+<details>
+  <summary><sub>12</sub> &nbsp;<strong>AI Engineer for Data Scientists Associate</strong> — <em>DataCamp · Official Associate Certification</em></summary>
+  <br />
+  <div align="center">
+    <img src="https://ghassenbrh.me/assets/certs/datacamp-ai-engineer.png" alt="AI Engineer for Data Scientists Associate — DataCamp" width="78%" />
+  </div>
+  <br />
+</details>
 
-**Additional Verified Credentials:**
-`DataCamp: AI Engineer for Data Scientists Associate` · `DataCamp: Python Data Associate` · `Anthropic: Claude API & AI Fluency` · `Cisco: C++ & Python Intermediate`
+<details>
+  <summary><sub>13</sub> &nbsp;<strong>Python Data Associate</strong> — <em>DataCamp · Official Associate Certification</em></summary>
+  <br />
+  <div align="center">
+    <img src="https://ghassenbrh.me/assets/certs/datacamp-python-associate.png" alt="Python Data Associate — DataCamp" width="78%" />
+  </div>
+  <br />
+</details>
 
 <br />
 
