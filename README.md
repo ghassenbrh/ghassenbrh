@@ -36,14 +36,14 @@
 
 <table>
   <tr>
-    <td width="240" align="center" valign="middle">
+    <td width="35%" align="center" valign="middle">
       <a href="https://ghassenbrh.me/#about">
-        <img src="https://ghassenbrh.me/Ghassen.jpeg" alt="Ghassen Ben Rhouma" width="220" />
+        <img src="https://ghassenbrh.me/Ghassen.jpeg" alt="Ghassen Ben Rhouma" width="100%" />
       </a>
-      <br /><br />
-      <sub><strong>M.Sc. Industry 4.0</strong><br />ENSIT · Tunis</sub>
+      <br />
+      <sub><strong>M.Sc. Industry 4.0</strong> · ENSIT Tunis</sub>
     </td>
-    <td valign="top">
+    <td width="65%" valign="middle">
       <h3>Designing intelligence through physical systems.</h3>
       <p>
         I’m <strong>Ghassen Ben Rhouma</strong>, an Embedded AI, Computer Vision, and Industrial Automation graduate from <strong>ISSAT Mateur</strong> (University of Carthage, Honors <code>15.92/20</code>), currently pursuing a Master’s degree in <strong>Industry 4.0 at ENSIT</strong>.
@@ -51,28 +51,29 @@
       <p>
         I specialize in connecting deep learning models to physical hardware — from foundation-distilled UAV vision and real-time factory defect inspection on <strong>NVIDIA Jetson, Raspberry Pi 4 &amp; ESP32-S3</strong> to full 3D <strong>SOLIDWORKS &amp; ROS 2</strong> robotic digital twins.
       </p>
-      <table>
-        <tr>
-          <td width="50%">
-            <sub>01 /</sub> <strong>Real-Time Edge Vision</strong><br />
-            <sub>YOLOvx &amp; SAM 2.1 running under 50 ms on NVIDIA Jetson, RPi 4 &amp; edge GPUs.</sub>
-          </td>
-          <td width="50%">
-            <sub>02 /</sub> <strong>ROS 2 Digital Twins</strong><br />
-            <sub>SOLIDWORKS CSWA assemblies in Gazebo Harmonic + hand teleop.</sub>
-          </td>
-        </tr>
-        <tr>
-          <td width="50%">
-            <sub>03 /</sub> <strong>Factory PLC &amp; HMI</strong><br />
-            <sub>Unitronics PLC, ESP32-S3 LVGL touchscreens &amp; UART/JSON telemetry.</sub>
-          </td>
-          <td width="50%">
-            <sub>04 /</sub> <strong>Honors &amp; Licenses</strong><br />
-            <sub>2× Excellence Awards (ISSAT Mateur), B.Sc. EEA &amp; M.Sc. Industry 4.0.</sub>
-          </td>
-        </tr>
-      </table>
+    </td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <td width="50%">
+      <sub>01 /</sub> <strong>Real-Time Edge Vision</strong><br />
+      <sub>YOLOvx &amp; SAM 2.1 running under 50 ms on NVIDIA Jetson, RPi 4 &amp; edge GPUs.</sub>
+    </td>
+    <td width="50%">
+      <sub>02 /</sub> <strong>ROS 2 Digital Twins</strong><br />
+      <sub>SOLIDWORKS CSWA assemblies in Gazebo Harmonic + hand teleop.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <sub>03 /</sub> <strong>Factory PLC &amp; HMI</strong><br />
+      <sub>Unitronics PLC, ESP32-S3 LVGL touchscreens &amp; UART/JSON telemetry.</sub>
+    </td>
+    <td width="50%">
+      <sub>04 /</sub> <strong>Honors &amp; Licenses</strong><br />
+      <sub>2× Excellence Awards (ISSAT Mateur), B.Sc. EEA &amp; M.Sc. Industry 4.0.</sub>
     </td>
   </tr>
 </table>
