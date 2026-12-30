@@ -12,7 +12,7 @@
 
 <p>
   <strong>Embedded AI, Computer Vision &amp; Industry 4.0 Engineer</strong> · Tunis, Tunisia<br />
-  <sub>Building real-time edge vision systems, ROS 2 robotic digital twins, and factory-floor hardware.</sub>
+  <sub>I build embedded vision systems, ROS 2 robotic digital twins, and edge hardware that runs on real factory floors.</sub>
 </p>
 
 <br />
@@ -32,47 +32,191 @@
 
 ---
 
-## `01` · Experience & Education
+## `01` · About & Engineering Philosophy
 
-| Period | Role / Degree | Organization | Key Highlights |
-| :--- | :--- | :--- | :--- |
-| **Sep 2026 – Present** | **M.Sc. in Industry 4.0** | **ENSIT** · Tunis | Cyber-physical systems, ROS 2 digital twins, cobotics &amp; industrial AI |
-| **Feb 2026 – Jun 2026** | **Embedded AI Intern (Capstone)** | **AVOCarbon** · El Fahs | YOLOv11 defect inspection (`~95% mAP`, `<50 ms` on RPi 4) + 30 FPS ESP32-S3 LVGL HMI |
-| **Jul 2025 – Aug 2025** | **Industrial Automation Intern** | **AVOCarbon** · El Fahs | Unitronics PLC (UniLogic, GRAFCET) &amp; HMIs for a 4-station coil bonding line |
-| **Sep 2023 – Jun 2026** | **B.Sc. Electronics &amp; Automation** | **ISSAT Mateur** | Graduated with Honors (`15.92/20`), Highest Capstone Distinction, 2× Excellence Awards |
-| **Jun 2023** | **Baccalauréat Technologie** | **Lycée Mahmoud Messadi** | Electrical/mechanical systems, CAD drawing, logic circuits &amp; automation |
+<table>
+  <tr>
+    <td width="27%" align="center" valign="middle">
+      <a href="https://ghassenbrh.me/#about">
+        <img src="https://ghassenbrh.me/Ghassen.jpeg" alt="Ghassen Ben Rhouma" width="100%" />
+      </a>
+      <br />
+      <sub><strong>M.Sc. Industry 4.0</strong> · ENSIT Tunis</sub>
+    </td>
+    <td width="73%" valign="top">
+      <h3>Designing intelligence through physical systems.</h3>
+      <p>
+        I’m <strong>Ghassen Ben Rhouma</strong>, an Embedded AI, Computer Vision, and Industrial Automation graduate from <strong>ISSAT Mateur</strong> (University of Carthage, Honors <code>15.92/20</code>), currently pursuing a Master’s degree in <strong>Industry 4.0 at ENSIT</strong>.
+      </p>
+      <p>
+        I specialize in connecting deep learning models to physical hardware — from foundation-distilled UAV vision and real-time factory defect inspection on <strong>Raspberry Pi 4 &amp; ESP32-S3</strong> to full 3D <strong>SOLIDWORKS &amp; ROS 2 Jazzy</strong> robotic digital twins.
+      </p>
+      <table>
+        <tr>
+          <td width="50%">
+            <strong><code>01</code> Real-Time Edge Vision</strong> · <code>~95% mAP</code><br />
+            <sub>YOLOv11 &amp; SAM 2.1 running under 50 ms on RPi 4 &amp; edge GPUs.</sub>
+          </td>
+          <td width="50%">
+            <strong><code>02</code> ROS 2 Digital Twins</strong> · <code>5–6 DOF</code><br />
+            <sub>SOLIDWORKS CSWA assemblies in Gazebo Harmonic + hand teleop.</sub>
+          </td>
+        </tr>
+        <tr>
+          <td width="50%">
+            <strong><code>03</code> Factory PLC &amp; HMI</strong> · <code>AVOCARBON</code><br />
+            <sub>Unitronics PLC, ESP32-S3 LVGL touchscreens &amp; UART/JSON telemetry.</sub>
+          </td>
+          <td width="50%">
+            <strong><code>04</code> Honors &amp; Licenses</strong> · <code>15.92 / 20</code><br />
+            <sub>2× Excellence Awards, CSWA, Stanford ML/DL &amp; EASA A1/A3 Pilot.</sub>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
 <br />
 
 ---
 
-## `02` · Core Engineering Stack
+## `02` · Experience & Education
 
-<div align="center">
-
-<a href="https://ghassenbrh.me/#expertise">
-  <img src="https://skillicons.dev/icons?i=py,cpp,pytorch,tensorflow,opencv,ros,raspberrypi,arduino,matlab,fastapi,docker,linux,git,grafana,vscode&perline=8&theme=dark" alt="Core Tech Stack" />
-</a>
-
-<br /><br />
-
-<img src="https://img.shields.io/badge/NVIDIA_Jetson_%26_CUDA-0d1015?style=for-the-badge&logo=nvidia&logoColor=76B900" alt="NVIDIA Jetson" />
-<img src="https://img.shields.io/badge/SOLIDWORKS_(CSWA)-0d1015?style=for-the-badge&logo=dassaultsystemes&logoColor=e11d48" alt="SOLIDWORKS" />
-<img src="https://img.shields.io/badge/Gazebo_Harmonic-0d1015?style=for-the-badge&logo=gazebo&logoColor=f59e0b" alt="Gazebo" />
-<img src="https://img.shields.io/badge/ESP32--S3_%2F_LVGL-0d1015?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="ESP32-S3" />
-<br />
-<img src="https://img.shields.io/badge/ONNX_%2F_NCNN-0d1015?style=for-the-badge&logo=onnx&logoColor=14b8a6" alt="ONNX" />
-<img src="https://img.shields.io/badge/SAM_2.1_%2F_DINOv2-0d1015?style=for-the-badge&logo=meta&logoColor=38bdf8" alt="Meta SAM 2.1" />
-<img src="https://img.shields.io/badge/Siemens_TIA_%2F_PLC-0d1015?style=for-the-badge&logo=siemens&logoColor=009999" alt="Siemens TIA" />
-<img src="https://img.shields.io/badge/Node--RED_%2F_MQTT-0d1015?style=for-the-badge&logo=nodered&logoColor=f43f5e" alt="Node-RED" />
-
-</div>
+<table>
+  <tr>
+    <td width="32%" align="center" valign="middle">
+      <a href="https://ghassenbrh.me/#journey">
+        <img src="https://ghassenbrh.me/assets/journey/ensit.jpg" alt="ENSIT — École Nationale Supérieure d'Ingénieurs de Tunis" width="100%" />
+      </a>
+      <sub><code>TUNIS · ENSIT</code></sub>
+    </td>
+    <td width="68%" valign="middle">
+      <sub><code>SEP 2026 – PRESENT</code> · <code>MASTER'S DEGREE</code></sub>
+      <h4>01 · M.Sc. in Industry 4.0 — ENSIT</h4>
+      <p>Cyber-physical systems, robotic digital twins, industrial IoT, cobotics, and applied deep learning for smart manufacturing at École Nationale Supérieure d’Ingénieurs de Tunis.</p>
+      <sub><code>ROS 2 Jazzy</code> · <code>SOLIDWORKS</code> · <code>PyTorch</code> · <code>MQTT</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" align="center" valign="middle">
+      <a href="https://ghassenbrh.me/#journey">
+        <img src="https://ghassenbrh.me/assets/journey/avocarbon.png" alt="AVOCarbon Group — SAME Tunisie Plant" width="100%" />
+      </a>
+      <sub><code>EL FAHS · CAPSTONE PFE</code></sub>
+    </td>
+    <td width="68%" valign="middle">
+      <sub><code>FEB 2026 – JUN 2026</code> · <code>ENGINEERING CAPSTONE (PFE)</code></sub>
+      <h4>02 · Embedded AI Engineer Intern — AVOCarbon (S.A.M.E Tunisie)</h4>
+      <p>Architected &amp; deployed a real-time YOLOv11 automotive inductor defect inspection station (<strong>~95% mAP</strong>, <strong>&lt;50 ms</strong> on Raspberry Pi 4) linked via UART/JSON to a 30 FPS ESP32-S3 LVGL HMI.</p>
+      <sub><code>YOLOv11</code> · <code>Raspberry Pi 4</code> · <code>ESP32-S3</code> · <code>LVGL</code> · <code>FreeRTOS</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" align="center" valign="middle">
+      <a href="https://ghassenbrh.me/#journey">
+        <img src="https://ghassenbrh.me/assets/smart-station-hardware.png" alt="AVOCarbon Industrial Automation & Hardware Rig" width="100%" />
+      </a>
+      <sub><code>EL FAHS · AUTOMATION</code></sub>
+    </td>
+    <td width="68%" valign="middle">
+      <sub><code>JUL 2025 – AUG 2025</code> · <code>INDUSTRIAL INTERNSHIP</code></sub>
+      <h4>03 · Industrial Automation Intern — AVOCarbon (S.A.M.E Tunisie)</h4>
+      <p>Programmed Unitronics PLC control logic (UniLogic, GRAFCET) &amp; custom operator HMIs for a 4-station automated copper/ferrite coil bonding line.</p>
+      <sub><code>Unitronics PLC</code> · <code>UniLogic</code> · <code>GRAFCET</code> · <code>Industrial HMI</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" align="center" valign="middle">
+      <a href="https://ghassenbrh.me/#journey">
+        <img src="https://ghassenbrh.me/assets/journey/issatm.jpg" alt="ISSAT Mateur — Université de Carthage" width="100%" />
+      </a>
+      <sub><code>MATEUR · HONORS 15.92/20</code></sub>
+    </td>
+    <td width="68%" valign="middle">
+      <sub><code>SEP 2023 – JUN 2026</code> · <code>BACHELOR'S DEGREE</code></sub>
+      <h4>04 · B.Sc. Electronics, Electrical &amp; Automation — ISSAT Mateur</h4>
+      <p>Graduated with <strong>Honors (15.92/20)</strong>, Highest Distinction on Capstone, and two consecutive <strong>Academic Excellence Awards</strong> (University of Carthage).</p>
+      <sub><code>C / C++</code> · <code>STM32</code> · <code>FPGA</code> · <code>Python</code> · <code>Automation</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" align="center" valign="middle">
+      <a href="https://ghassenbrh.me/#journey">
+        <img src="https://ghassenbrh.me/assets/journey/lmmf-campus.jpg" alt="Lycée Mahmoud Messadi El Fahs — Campus" width="64%" />
+        <img src="https://ghassenbrh.me/assets/journey/lmmf-crest.jpg" alt="Lycée Mahmoud Messadi El Fahs — Crest 1968" width="32%" />
+      </a>
+      <br />
+      <sub><code>EL FAHS · EST. 1968</code></sub>
+    </td>
+    <td width="68%" valign="middle">
+      <sub><code>GRADUATED JUN 2023</code> · <code>NATIONAL BACCALAUREATE</code></sub>
+      <h4>05 · Baccalauréat Technologie — Lycée Mahmoud Messadi</h4>
+      <p>Strong foundation in electrical &amp; mechanical engineering, technical CAD drawing, logic circuits, automated systems, mathematics, and physics.</p>
+      <sub><code>SOLIDWORKS</code> · <code>GRAFCET</code> · <code>Electronics</code></sub>
+    </td>
+  </tr>
+</table>
 
 <br />
 
 ---
 
-## `03` · Selected Engineering Work
+## `03` · Core Engineering Stack
+
+<table>
+  <tr>
+    <td width="24%"><strong>AI &amp; Computer Vision</strong></td>
+    <td width="76%">
+      <img src="https://img.shields.io/badge/PyTorch-0d1015?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/TensorFlow-0d1015?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" />
+      <img src="https://img.shields.io/badge/OpenCV_%26_YOLOv11-0d1015?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="OpenCV & YOLOv11" />
+      <img src="https://img.shields.io/badge/NVIDIA_Jetson_%26_CUDA-0d1015?style=for-the-badge&logo=nvidia&logoColor=76B900" alt="NVIDIA Jetson" />
+      <img src="https://img.shields.io/badge/SAM_2.1_%26_DINOv2-0d1015?style=for-the-badge&logo=meta&logoColor=38bdf8" alt="Meta SAM 2.1" />
+      <img src="https://img.shields.io/badge/ONNX_%26_NCNN-0d1015?style=for-the-badge&logo=onnx&logoColor=14b8a6" alt="ONNX" />
+      <img src="https://img.shields.io/badge/MediaPipe-0d1015?style=for-the-badge&logo=google&logoColor=06b6d4" alt="MediaPipe" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Robotics &amp; 3D CAD</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/ROS_2_Jazzy-0d1015?style=for-the-badge&logo=ros&logoColor=ffffff" alt="ROS 2" />
+      <img src="https://img.shields.io/badge/Gazebo_Harmonic-0d1015?style=for-the-badge&logo=ros&logoColor=f59e0b" alt="Gazebo Harmonic" />
+      <img src="https://img.shields.io/badge/SOLIDWORKS_(CSWA)-0d1015?style=for-the-badge&logo=dassaultsystemes&logoColor=e11d48" alt="SOLIDWORKS" />
+      <img src="https://img.shields.io/badge/MATLAB_%26_Simulink-0d1015?style=for-the-badge&logo=octave&logoColor=f97316" alt="MATLAB" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Embedded &amp; PLC</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Raspberry_Pi_4-0d1015?style=for-the-badge&logo=raspberrypi&logoColor=C51A4A" alt="Raspberry Pi 4" />
+      <img src="https://img.shields.io/badge/ESP32--S3_%26_LVGL-0d1015?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="ESP32-S3" />
+      <img src="https://img.shields.io/badge/Arduino_%26_FreeRTOS-0d1015?style=for-the-badge&logo=arduino&logoColor=00979D" alt="Arduino" />
+      <img src="https://img.shields.io/badge/STM32_%26_FPGA-0d1015?style=for-the-badge&logo=stmicroelectronics&logoColor=38bdf8" alt="STM32" />
+      <img src="https://img.shields.io/badge/Unitronics_%26_Siemens_PLC-0d1015?style=for-the-badge&logo=siemens&logoColor=009999" alt="PLC" />
+      <img src="https://img.shields.io/badge/Node--RED_%26_MQTT-0d1015?style=for-the-badge&logo=nodered&logoColor=f43f5e" alt="Node-RED" />
+      <img src="https://img.shields.io/badge/Grafana_IIoT-0d1015?style=for-the-badge&logo=grafana&logoColor=F46800" alt="Grafana" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Code &amp; Infrastructure</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-0d1015?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+      <img src="https://img.shields.io/badge/C_%2F_C++-0d1015?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
+      <img src="https://img.shields.io/badge/FastAPI-0d1015?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Docker-0d1015?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+      <img src="https://img.shields.io/badge/Ubuntu_%2F_Linux-0d1015?style=for-the-badge&logo=ubuntu&logoColor=E95420" alt="Ubuntu" />
+      <img src="https://img.shields.io/badge/Git_%26_GitHub-0d1015?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+      <img src="https://img.shields.io/badge/Odoo_ERP_%2F_MES-0d1015?style=for-the-badge&logo=odoo&logoColor=a855f7" alt="Odoo" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+---
+
+## `04` · Selected Engineering Work
 
 <table>
   <tr>
@@ -87,6 +231,7 @@
         <img src="https://img.shields.io/badge/50_Hz_Hand_Teleop-14b8a6?style=flat-square" alt="Teleop" />
         <img src="https://img.shields.io/badge/ROS_2_Jazzy-0d1015?style=flat-square&logo=ros&logoColor=ffffff" alt="ROS 2" />
       </p>
+      <sub><a href="https://github.com/ghassenbrh/ericc2-ensit-vision">ROS 2 Repo ↗</a> · <a href="https://github.com/ghassenbrh/ericc2-ensit-vision-ai">Vision AI Repo ↗</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ghassenbrh/ECOVision-Coastal-FoundationSeg">
@@ -97,8 +242,9 @@
       <p>
         <img src="https://img.shields.io/badge/79.5%25_mAP%4050-14b8a6?style=flat-square" alt="mAP" />
         <img src="https://img.shields.io/badge/77.9_FPS_CUDA-f59e0b?style=flat-square" alt="CUDA" />
-        <img src="https://img.shields.io/badge/7.15_FPS_RPi_4-0d1015?style=flat-square&logo=raspberrypi&logoColor=a22846" alt="RPi 4" />
+        <img src="https://img.shields.io/badge/7.15_FPS_RPi_4-0d1015?style=flat-square&logo=raspberrypi&logoColor=C51A4A" alt="RPi 4" />
       </p>
+      <sub><a href="https://github.com/ghassenbrh/ECOVision-Coastal-FoundationSeg">GitHub Repo ↗</a></sub>
     </td>
   </tr>
   <tr>
@@ -113,6 +259,7 @@
         <img src="https://img.shields.io/badge/%3C50ms_Latency-f59e0b?style=flat-square" alt="Latency" />
         <img src="https://img.shields.io/badge/ESP32--S3_LVGL-0d1015?style=flat-square&logo=espressif&logoColor=E7352C" alt="ESP32-S3" />
       </p>
+      <sub><a href="https://ghassenbrh.me/#projects">Full PFE Showcase ↗</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://raw.githubusercontent.com/ghassenbrh/ericc2-ensit-vision/main/images/gazebo_showcase.png">
@@ -125,6 +272,7 @@
         <li><strong>Custom 6-DOF Cobot Arm</strong> — From-scratch SOLIDWORKS + ROS 2</li>
         <li><strong>AI-Assisted Smart Irrigation</strong> — Autonomous sensor-fusion IoT</li>
       </ul>
+      <sub><a href="https://github.com/ghassenbrh?tab=repositories">All GitHub Repositories ↗</a></sub>
     </td>
   </tr>
 </table>
@@ -133,9 +281,46 @@
 
 ---
 
-## `04` · Interactive Certificates Archive (Click to Inspect)
+## `05` · Diplomas, Honors & Verified Certificates Archive
 
-<sub>Click any row below to expand &amp; inspect the verified certificate, or <a href="https://ghassenbrh.me/#honors"><strong>browse the full interactive accordion on ghassenbrh.me ↗</strong></a></sub>
+### Official Diplomas, Excellence Awards &amp; Industrial Attestations
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://ghassenbrh.me/#honors"><img src="https://ghassenbrh.me/assets/honors/issatm-eea-diploma.png" alt="National Bachelor's Degree in EEA — ISSAT Mateur" height="145" /></a><br />
+      <sub><strong>National Bachelor’s Degree (EEA)</strong><br />ISSAT Mateur · Mention Bien (15.92/20) · Jun 2026</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://ghassenbrh.me/#honors"><img src="https://ghassenbrh.me/assets/honors/issatm-trophy-2026.png" alt="Academic Excellence Crystal Trophy — GPA 15.92/20" height="145" /></a><br />
+      <sub><strong>Academic Excellence Crystal Trophy</strong><br />ISSAT Mateur · 3rd Year EEA · 15.92/20</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://ghassenbrh.me/#honors"><img src="https://ghassenbrh.me/assets/honors/issatm-excellence-2026.png" alt="Academic Excellence Award Certificate 2025-2026" height="145" /></a><br />
+      <sub><strong>Excellence Award Certificate (2025–2026)</strong><br />ISSAT Mateur · 3rd Year &amp; Capstone Distinction</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://ghassenbrh.me/#honors"><img src="https://ghassenbrh.me/assets/honors/issatm-excellence-2025.png" alt="Academic Excellence Award Certificate 2024-2025" height="145" /></a><br />
+      <sub><strong>Excellence Award Certificate (2024–2025)</strong><br />ISSAT Mateur · 2nd Year EEA · 15.26/20</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://ghassenbrh.me/#honors"><img src="https://ghassenbrh.me/assets/honors/avocarbon-internship-2026.png" alt="AVOCarbon Internship Attestation — Embedded AI PFE" height="145" /></a><br />
+      <sub><strong>Internship Attestation — Embedded AI PFE</strong><br />AVOCarbon · Réf AG-2605002 · Feb–May 2026</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://ghassenbrh.me/#honors"><img src="https://ghassenbrh.me/assets/honors/avocarbon-internship-2025.png" alt="AVOCarbon Internship Attestation — Industrial Automation" height="145" /></a><br />
+      <sub><strong>Internship Attestation — Automation</strong><br />AVOCarbon · Réf AG-2509002 · Jul–Aug 2025</sub>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+### Verified Licenses &amp; Certificates Archive (11 / 11 — Click Any Row to Inspect)
+
+<sub>Click any certificate below to inspect it full-size, or <a href="https://ghassenbrh.me/#honors"><strong>browse the interactive accordion on ghassenbrh.me ↗</strong></a></sub>
 
 <br />
 
@@ -152,22 +337,22 @@
   <summary><strong>02 / 11 · EASA / DGAC Remote Pilot License (UAS A1/A3)</strong> — <em>European Union Aviation Safety Agency · FRA-RP-000000175094</em></summary>
   <br />
   <div align="center">
-    <img src="https://ghassenbrh.me/assets/certs/easa-a1a3.png" alt="EASA / DGAC Remote Pilot License" width="78%" />
+    <img src="https://ghassenbrh.me/assets/certs/easa-a1a3.png" alt="EASA / DGAC Remote Pilot License (UAS A1/A3)" width="78%" />
   </div>
   <br />
 </details>
 
 <details>
-  <summary><strong>03 / 11 · Deep Learning Specialization (5 Courses)</strong> — <em>DeepLearning.AI · Stanford</em></summary>
+  <summary><strong>03 / 11 · Deep Learning Specialization (5 Courses)</strong> — <em>DeepLearning.AI · Stanford · ID: 4JIOKHNAK74A</em></summary>
   <br />
   <div align="center">
-    <img src="https://ghassenbrh.me/assets/certs/deep-learning.png" alt="Deep Learning Specialization" width="78%" />
+    <img src="https://ghassenbrh.me/assets/certs/deep-learning.png" alt="Deep Learning Specialization (5 Courses)" width="78%" />
   </div>
   <br />
 </details>
 
 <details>
-  <summary><strong>04 / 11 · Machine Learning Specialization</strong> — <em>Stanford Online · DeepLearning.AI</em></summary>
+  <summary><strong>04 / 11 · Machine Learning Specialization</strong> — <em>Stanford Online · DeepLearning.AI · ID: 97NL8OU9VN77</em></summary>
   <br />
   <div align="center">
     <img src="https://ghassenbrh.me/assets/certs/machine-learning.jpg" alt="Machine Learning Specialization" width="78%" />
@@ -176,10 +361,10 @@
 </details>
 
 <details>
-  <summary><strong>05 / 11 · SOLIDWORKS 3D CAD for Education Specialization</strong> — <em>Dassault Systèmes · Coursera</em></summary>
+  <summary><strong>05 / 11 · SOLIDWORKS 3D CAD for Education Specialization</strong> — <em>Dassault Systèmes · Coursera · ID: 478JXE4Y0F7U</em></summary>
   <br />
   <div align="center">
-    <img src="https://ghassenbrh.me/assets/certs/solidworks-education.png" alt="SOLIDWORKS 3D CAD Specialization" width="78%" />
+    <img src="https://ghassenbrh.me/assets/certs/solidworks-education.png" alt="SOLIDWORKS 3D CAD for Education Specialization" width="78%" />
   </div>
   <br />
 </details>
@@ -188,34 +373,34 @@
   <summary><strong>06 / 11 · Automating Image Processing &amp; Computer Vision</strong> — <em>MathWorks · MATLAB &amp; Simulink</em></summary>
   <br />
   <div align="center">
-    <img src="https://ghassenbrh.me/assets/certs/mathworks-vision.png" alt="MathWorks Computer Vision" width="78%" />
+    <img src="https://ghassenbrh.me/assets/certs/mathworks-vision.png" alt="Automating Image Processing & Computer Vision" width="78%" />
   </div>
   <br />
 </details>
 
 <details>
-  <summary><strong>07 / 11 · Industry 4.0 Smart Manufacturing</strong> — <em>UNIDO (United Nations)</em></summary>
+  <summary><strong>07 / 11 · Industry 4.0 Smart Manufacturing</strong> — <em>United Nations Industrial Development Organization (UNIDO)</em></summary>
   <br />
   <div align="center">
-    <img src="https://ghassenbrh.me/assets/certs/unido-industry40.png" alt="UNIDO Industry 4.0" width="78%" />
+    <img src="https://ghassenbrh.me/assets/certs/unido-industry40.png" alt="Industry 4.0 Smart Manufacturing — UNIDO" width="78%" />
   </div>
   <br />
 </details>
 
 <details>
-  <summary><strong>08 / 11 · Quality Management (ISO 9001:2015 &amp; TQM)</strong> — <em>UNIDO</em></summary>
+  <summary><strong>08 / 11 · Quality Management (ISO 9001:2015 &amp; TQM)</strong> — <em>UNIDO · ID: nHx6XoCst5</em></summary>
   <br />
   <div align="center">
-    <img src="https://ghassenbrh.me/assets/certs/unido-quality.png" alt="UNIDO ISO 9001 & TQM" width="78%" />
+    <img src="https://ghassenbrh.me/assets/certs/unido-quality.png" alt="Quality Management (ISO 9001:2015 & TQM)" width="78%" />
   </div>
   <br />
 </details>
 
 <details>
-  <summary><strong>09 / 11 · Google AI Essentials Specialization</strong> — <em>Google · Coursera</em></summary>
+  <summary><strong>09 / 11 · Google AI Essentials Specialization</strong> — <em>Google · Coursera · ID: E8Q0LV60VUJV</em></summary>
   <br />
   <div align="center">
-    <img src="https://ghassenbrh.me/assets/certs/google-ai.png" alt="Google AI Essentials" width="78%" />
+    <img src="https://ghassenbrh.me/assets/certs/google-ai.png" alt="Google AI Essentials Specialization" width="78%" />
   </div>
   <br />
 </details>
@@ -224,7 +409,7 @@
   <summary><strong>10 / 11 · CyberForge Cybersecurity Training &amp; CTF</strong> — <em>ENSIT · U.S. Embassy in Tunisia</em></summary>
   <br />
   <div align="center">
-    <img src="https://ghassenbrh.me/assets/certs/ensit-cyberforge.png" alt="ENSIT CyberForge" width="78%" />
+    <img src="https://ghassenbrh.me/assets/certs/ensit-cyberforge.png" alt="CyberForge Cybersecurity Training & CTF" width="78%" />
   </div>
   <br />
 </details>
@@ -233,55 +418,21 @@
   <summary><strong>11 / 11 · Odoo Integrated Production Systems (ERP / MES)</strong> — <em>ENSIT · Smart Manufacturing</em></summary>
   <br />
   <div align="center">
-    <img src="https://ghassenbrh.me/assets/certs/ensit-odoo-mes.jpg" alt="Odoo ERP / MES" width="78%" />
+    <img src="https://ghassenbrh.me/assets/certs/ensit-odoo-mes.jpg" alt="Odoo Integrated Production Systems (ERP / MES)" width="78%" />
   </div>
   <br />
 </details>
 
 <br />
 
-### Diplomas, Academic Honors &amp; Industrial Attestations
-
-<details>
-  <summary><strong>View All 6 Official Diplomas, Excellence Trophies &amp; AVOCarbon Attestations</strong></summary>
-  <br />
-  <table>
-    <tr>
-      <td width="33%" align="center">
-        <img src="https://ghassenbrh.me/assets/honors/issatm-eea-diploma.png" alt="Bachelor's Degree EEA" height="165" /><br />
-        <sub><strong>B.Sc. EEA Diploma (15.92/20)</strong><br />ISSAT Mateur · Jun 2026</sub>
-      </td>
-      <td width="33%" align="center">
-        <img src="https://ghassenbrh.me/assets/honors/issatm-trophy-2026.png" alt="Academic Excellence Trophy" height="165" /><br />
-        <sub><strong>Excellence Crystal Trophy</strong><br />3rd Year EEA · 15.92/20</sub>
-      </td>
-      <td width="33%" align="center">
-        <img src="https://ghassenbrh.me/assets/honors/issatm-excellence-2026.png" alt="Excellence Award 2025-2026" height="165" /><br />
-        <sub><strong>Excellence Award (2025–2026)</strong><br />ISSAT Mateur</sub>
-      </td>
-    </tr>
-    <tr>
-      <td width="33%" align="center">
-        <img src="https://ghassenbrh.me/assets/honors/issatm-excellence-2025.png" alt="Excellence Award 2024-2025" height="165" /><br />
-        <sub><strong>Excellence Award (15.26/20)</strong><br />2nd Year EEA · 2024–2025</sub>
-      </td>
-      <td width="33%" align="center">
-        <img src="https://ghassenbrh.me/assets/honors/avocarbon-internship-2026.png" alt="AVOCarbon Embedded AI PFE" height="165" /><br />
-        <sub><strong>AVOCarbon Attestation (PFE)</strong><br />Embedded AI · Feb–May 2026</sub>
-      </td>
-      <td width="33%" align="center">
-        <img src="https://ghassenbrh.me/assets/honors/avocarbon-internship-2025.png" alt="AVOCarbon Industrial Automation" height="165" /><br />
-        <sub><strong>AVOCarbon Attestation (PLC)</strong><br />Automation · Jul–Aug 2025</sub>
-      </td>
-    </tr>
-  </table>
-</details>
+**Additional Verified Credentials:**
+`DataCamp: AI Engineer for Data Scientists Associate` · `DataCamp: Python Data Associate` · `Anthropic: Claude API & AI Fluency` · `Cisco: C++ & Python Intermediate`
 
 <br />
 
 ---
 
-## `05` · GitHub Activity
+## `06` · GitHub Activity & Contact
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ghassenbrh&bg_color=08090c&color=c8cdd6&line=f59e0b&point=14b8a6&area=true&area_color=f59e0b&hide_border=true" width="100%" alt="Contribution Graph" />
@@ -292,11 +443,15 @@
 <br />
 
 <div align="center">
-  <sub>
-    <a href="https://ghassenbrh.me">Portfolio</a> ·
-    <a href="https://www.linkedin.com/in/ghassen-brh/">LinkedIn</a> ·
-    <a href="https://www.instagram.com/ghassen_brh">Instagram</a> ·
-    <a href="https://www.facebook.com/ghassen.brh">Facebook</a> ·
-    <a href="tel:+21628109555">+216 28 109 555</a>
-  </sub>
+  <p>
+    <strong>Languages:</strong> Arabic (Native) · French (C1) · English (B2+) · Chinese (HSK1)<br />
+    <sub>
+      <a href="https://ghassenbrh.me">ghassenbrh.me</a> ·
+      <a href="https://www.linkedin.com/in/ghassen-brh/">LinkedIn</a> ·
+      <a href="mailto:ghassenbenrhouma00@gmail.com">ghassenbenrhouma00@gmail.com</a> ·
+      <a href="https://www.instagram.com/ghassen_brh">Instagram</a> ·
+      <a href="https://www.facebook.com/ghassen.brh">Facebook</a> ·
+      <a href="tel:+21628109555">+216 28 109 555</a>
+    </sub>
+  </p>
 </div>
