@@ -32,7 +32,7 @@
 
 ---
 
-## `01` · About & Engineering Philosophy
+## 01 / About & Engineering Philosophy
 
 <table>
   <tr>
@@ -54,21 +54,21 @@
       <table>
         <tr>
           <td width="50%">
-            <strong><code>01</code> Real-Time Edge Vision</strong> · <code>~95% mAP</code><br />
+            <sub>01 /</sub> <strong>Real-Time Edge Vision</strong><br />
             <sub>YOLOv11 &amp; SAM 2.1 running under 50 ms on RPi 4 &amp; edge GPUs.</sub>
           </td>
           <td width="50%">
-            <strong><code>02</code> ROS 2 Digital Twins</strong> · <code>5–6 DOF</code><br />
+            <sub>02 /</sub> <strong>ROS 2 Digital Twins</strong><br />
             <sub>SOLIDWORKS CSWA assemblies in Gazebo Harmonic + hand teleop.</sub>
           </td>
         </tr>
         <tr>
           <td width="50%">
-            <strong><code>03</code> Factory PLC &amp; HMI</strong> · <code>AVOCARBON</code><br />
+            <sub>03 /</sub> <strong>Factory PLC &amp; HMI</strong><br />
             <sub>Unitronics PLC, ESP32-S3 LVGL touchscreens &amp; UART/JSON telemetry.</sub>
           </td>
           <td width="50%">
-            <strong><code>04</code> Honors &amp; Licenses</strong> · <code>15.92 / 20</code><br />
+            <sub>04 /</sub> <strong>Honors &amp; Licenses</strong><br />
             <sub>2× Excellence Awards, CSWA, Stanford ML/DL &amp; EASA A1/A3 Pilot.</sub>
           </td>
         </tr>
@@ -81,7 +81,7 @@
 
 ---
 
-## `02` · Experience & Education
+## 02 / Experience & Education
 
 <table>
   <tr>
@@ -93,7 +93,7 @@
     </td>
     <td width="68%" valign="middle">
       <sub><code>SEP 2026 – PRESENT</code> · <code>MASTER'S DEGREE</code></sub>
-      <h4>01 · M.Sc. in Industry 4.0 — ENSIT</h4>
+      <h4><sub>01 /</sub> M.Sc. in Industry 4.0 — ENSIT</h4>
       <p>Cyber-physical systems, robotic digital twins, industrial IoT, cobotics, and applied deep learning for smart manufacturing at École Nationale Supérieure d’Ingénieurs de Tunis.</p>
       <sub><code>ROS 2 Jazzy</code> · <code>SOLIDWORKS</code> · <code>PyTorch</code> · <code>MQTT</code></sub>
     </td>
@@ -107,7 +107,7 @@
     </td>
     <td width="68%" valign="middle">
       <sub><code>FEB 2026 – JUN 2026</code> · <code>ENGINEERING CAPSTONE (PFE)</code></sub>
-      <h4>02 · Embedded AI Engineer Intern — AVOCarbon (S.A.M.E Tunisie)</h4>
+      <h4><sub>02 /</sub> Embedded AI Engineer Intern — AVOCarbon (S.A.M.E Tunisie)</h4>
       <p>Architected &amp; deployed a real-time YOLOv11 automotive inductor defect inspection station (<strong>~95% mAP</strong>, <strong>&lt;50 ms</strong> on Raspberry Pi 4) linked via UART/JSON to a 30 FPS ESP32-S3 LVGL HMI.</p>
       <sub><code>YOLOv11</code> · <code>Raspberry Pi 4</code> · <code>ESP32-S3</code> · <code>LVGL</code> · <code>FreeRTOS</code></sub>
     </td>
@@ -121,7 +121,7 @@
     </td>
     <td width="68%" valign="middle">
       <sub><code>JUL 2025 – AUG 2025</code> · <code>INDUSTRIAL INTERNSHIP</code></sub>
-      <h4>03 · Industrial Automation Intern — AVOCarbon (S.A.M.E Tunisie)</h4>
+      <h4><sub>03 /</sub> Industrial Automation Intern — AVOCarbon (S.A.M.E Tunisie)</h4>
       <p>Programmed Unitronics PLC control logic (UniLogic, GRAFCET) &amp; custom operator HMIs for a 4-station automated copper/ferrite coil bonding line.</p>
       <sub><code>Unitronics PLC</code> · <code>UniLogic</code> · <code>GRAFCET</code> · <code>Industrial HMI</code></sub>
     </td>
@@ -135,7 +135,7 @@
     </td>
     <td width="68%" valign="middle">
       <sub><code>SEP 2023 – JUN 2026</code> · <code>BACHELOR'S DEGREE</code></sub>
-      <h4>04 · B.Sc. Electronics, Electrical &amp; Automation — ISSAT Mateur</h4>
+      <h4><sub>04 /</sub> B.Sc. Electronics, Electrical &amp; Automation — ISSAT Mateur</h4>
       <p>Graduated with <strong>Honors (15.92/20)</strong>, Highest Distinction on Capstone, and two consecutive <strong>Academic Excellence Awards</strong> (University of Carthage).</p>
       <sub><code>C / C++</code> · <code>STM32</code> · <code>FPGA</code> · <code>Python</code> · <code>Automation</code></sub>
     </td>
@@ -151,7 +151,7 @@
     </td>
     <td width="68%" valign="middle">
       <sub><code>GRADUATED JUN 2023</code> · <code>NATIONAL BACCALAUREATE</code></sub>
-      <h4>05 · Baccalauréat Technologie — Lycée Mahmoud Messadi</h4>
+      <h4><sub>05 /</sub> Baccalauréat Technologie — Lycée Mahmoud Messadi</h4>
       <p>Strong foundation in electrical &amp; mechanical engineering, technical CAD drawing, logic circuits, automated systems, mathematics, and physics.</p>
       <sub><code>SOLIDWORKS</code> · <code>GRAFCET</code> · <code>Electronics</code></sub>
     </td>
@@ -162,7 +162,7 @@
 
 ---
 
-## `03` · Core Engineering Stack
+## 03 / Core Engineering Stack
 
 <table>
   <tr>
@@ -216,7 +216,7 @@
 
 ---
 
-## `04` · Selected Engineering Work
+## 04 / Selected Engineering Work
 
 <table>
   <tr>
@@ -224,7 +224,7 @@
       <a href="https://github.com/ghassenbrh/ericc2-ensit-vision">
         <img src="https://raw.githubusercontent.com/ghassenbrh/ericc2-ensit-vision/main/images/hand_teleop_tracking.png" alt="ERICC 2 ROS 2 Digital Twin" width="100%" />
       </a>
-      <h4>01 · <a href="https://github.com/ghassenbrh/ericc2-ensit-vision">ERICC 2 — 5-DOF Vision Manipulator Twin</a></h4>
+      <h4><sub>01 /</sub> <a href="https://github.com/ghassenbrh/ericc2-ensit-vision">ERICC 2 — 5-DOF Vision Manipulator Twin</a></h4>
       <p>Full CAD-to-physics digital twin of ENSIT's 5-DOF robotic arm with a custom 2-axis RGB wrist, ISO A3 drawings, Gazebo Harmonic PBR physics, and 50 Hz MediaPipe hand-gesture teleop.</p>
       <p>
         <img src="https://img.shields.io/badge/752.5_mm_Reach-f59e0b?style=flat-square" alt="Reach" />
@@ -237,7 +237,7 @@
       <a href="https://github.com/ghassenbrh/ECOVision-Coastal-FoundationSeg">
         <img src="https://raw.githubusercontent.com/ghassenbrh/ECOVision-Coastal-FoundationSeg/main/showcase_media/uav_mahdia_mission_demo.gif" alt="ECOVision 4.0 UAV Segmentation" width="100%" />
       </a>
-      <h4>02 · <a href="https://github.com/ghassenbrh/ECOVision-Coastal-FoundationSeg">ECOVision 4.0 — Coastal FoundationSeg</a></h4>
+      <h4><sub>02 /</sub> <a href="https://github.com/ghassenbrh/ECOVision-Coastal-FoundationSeg">ECOVision 4.0 — Coastal FoundationSeg</a></h4>
       <p>Distilled Meta SAM 2.1 + DINOv2 + YOLO11m-seg into a <strong>5.58 MB</strong> edge student for UAV marine-litter segmentation with a 16-GCP Mahdia drone simulator and WebGPU PWA.</p>
       <p>
         <img src="https://img.shields.io/badge/79.5%25_mAP%4050-14b8a6?style=flat-square" alt="mAP" />
@@ -252,7 +252,7 @@
       <a href="https://ghassenbrh.me/#projects">
         <img src="https://ghassenbrh.me/assets/smart-station-hardware.png" alt="AVOCarbon Smart Optical QC Station" width="100%" />
       </a>
-      <h4>03 · <a href="https://ghassenbrh.me/#projects">Smart Optical QC Station (AVOCarbon PFE)</a></h4>
+      <h4><sub>03 /</sub> <a href="https://ghassenbrh.me/#projects">Smart Optical QC Station (AVOCarbon PFE)</a></h4>
       <p>Production-line automotive inductor inspection running YOLOv11 on Raspberry Pi 4 + 12.3 MP HQ Camera, streamed via UART/JSON to a 30 FPS ESP32-S3 LVGL touchscreen.</p>
       <p>
         <img src="https://img.shields.io/badge/~95%25_mAP-14b8a6?style=flat-square" alt="mAP" />
@@ -265,7 +265,7 @@
       <a href="https://raw.githubusercontent.com/ghassenbrh/ericc2-ensit-vision/main/images/gazebo_showcase.png">
         <img src="https://raw.githubusercontent.com/ghassenbrh/ericc2-ensit-vision/main/images/gazebo_showcase.png" alt="Gazebo PBR & CAD Systems" width="100%" />
       </a>
-      <h4>04 · More Robotics &amp; Edge Systems</h4>
+      <h4><sub>04 /</sub> More Robotics &amp; Edge Systems</h4>
       <ul>
         <li><strong>myCobot 280 Digital Twin</strong> — ROS 2, Xacro/DAE, RViz &amp; Gazebo</li>
         <li><strong>7-Class Factory PPE Vision</strong> — Real-time YOLOv11 industrial safety</li>
@@ -281,7 +281,7 @@
 
 ---
 
-## `05` · Diplomas, Honors & Verified Certificates Archive
+## 05 / Diplomas, Honors & Verified Certificates Archive
 
 ### Official Diplomas, Excellence Awards &amp; Industrial Attestations
 
@@ -318,14 +318,14 @@
 
 <br />
 
-### Verified Licenses &amp; Certificates Archive (11 / 11 — Click Any Row to Inspect)
+### Verified Licenses &amp; Certificates Archive (11 Verified — Click Any Row to Inspect)
 
 <sub>Click any certificate below to inspect it full-size, or <a href="https://ghassenbrh.me/#honors"><strong>browse the interactive accordion on ghassenbrh.me ↗</strong></a></sub>
 
 <br />
 
 <details open>
-  <summary><strong>01 / 11 · Certified SOLIDWORKS Associate (CSWA)</strong> — <em>Dassault Systèmes · ID: C-DXN6AKH72Y</em></summary>
+  <summary><sub>01</sub> &nbsp;<strong>Certified SOLIDWORKS Associate (CSWA)</strong> — <em>Dassault Systèmes · ID: C-DXN6AKH72Y</em></summary>
   <br />
   <div align="center">
     <img src="https://ghassenbrh.me/assets/certs/cswa-solidworks.png" alt="Certified SOLIDWORKS Associate (CSWA)" width="78%" />
@@ -334,7 +334,7 @@
 </details>
 
 <details>
-  <summary><strong>02 / 11 · EASA / DGAC Remote Pilot License (UAS A1/A3)</strong> — <em>European Union Aviation Safety Agency · FRA-RP-000000175094</em></summary>
+  <summary><sub>02</sub> &nbsp;<strong>EASA / DGAC Remote Pilot License (UAS A1/A3)</strong> — <em>European Union Aviation Safety Agency · FRA-RP-000000175094</em></summary>
   <br />
   <div align="center">
     <img src="https://ghassenbrh.me/assets/certs/easa-a1a3.png" alt="EASA / DGAC Remote Pilot License (UAS A1/A3)" width="78%" />
@@ -343,7 +343,7 @@
 </details>
 
 <details>
-  <summary><strong>03 / 11 · Deep Learning Specialization (5 Courses)</strong> — <em>DeepLearning.AI · Stanford · ID: 4JIOKHNAK74A</em></summary>
+  <summary><sub>03</sub> &nbsp;<strong>Deep Learning Specialization (5 Courses)</strong> — <em>DeepLearning.AI · Stanford · ID: 4JIOKHNAK74A</em></summary>
   <br />
   <div align="center">
     <img src="https://ghassenbrh.me/assets/certs/deep-learning.png" alt="Deep Learning Specialization (5 Courses)" width="78%" />
@@ -352,7 +352,7 @@
 </details>
 
 <details>
-  <summary><strong>04 / 11 · Machine Learning Specialization</strong> — <em>Stanford Online · DeepLearning.AI · ID: 97NL8OU9VN77</em></summary>
+  <summary><sub>04</sub> &nbsp;<strong>Machine Learning Specialization</strong> — <em>Stanford Online · DeepLearning.AI · ID: 97NL8OU9VN77</em></summary>
   <br />
   <div align="center">
     <img src="https://ghassenbrh.me/assets/certs/machine-learning.jpg" alt="Machine Learning Specialization" width="78%" />
@@ -361,7 +361,7 @@
 </details>
 
 <details>
-  <summary><strong>05 / 11 · SOLIDWORKS 3D CAD for Education Specialization</strong> — <em>Dassault Systèmes · Coursera · ID: 478JXE4Y0F7U</em></summary>
+  <summary><sub>05</sub> &nbsp;<strong>SOLIDWORKS 3D CAD for Education Specialization</strong> — <em>Dassault Systèmes · Coursera · ID: 478JXE4Y0F7U</em></summary>
   <br />
   <div align="center">
     <img src="https://ghassenbrh.me/assets/certs/solidworks-education.png" alt="SOLIDWORKS 3D CAD for Education Specialization" width="78%" />
@@ -370,7 +370,7 @@
 </details>
 
 <details>
-  <summary><strong>06 / 11 · Automating Image Processing &amp; Computer Vision</strong> — <em>MathWorks · MATLAB &amp; Simulink</em></summary>
+  <summary><sub>06</sub> &nbsp;<strong>Automating Image Processing &amp; Computer Vision</strong> — <em>MathWorks · MATLAB &amp; Simulink</em></summary>
   <br />
   <div align="center">
     <img src="https://ghassenbrh.me/assets/certs/mathworks-vision.png" alt="Automating Image Processing & Computer Vision" width="78%" />
@@ -379,7 +379,7 @@
 </details>
 
 <details>
-  <summary><strong>07 / 11 · Industry 4.0 Smart Manufacturing</strong> — <em>United Nations Industrial Development Organization (UNIDO)</em></summary>
+  <summary><sub>07</sub> &nbsp;<strong>Industry 4.0 Smart Manufacturing</strong> — <em>United Nations Industrial Development Organization (UNIDO)</em></summary>
   <br />
   <div align="center">
     <img src="https://ghassenbrh.me/assets/certs/unido-industry40.png" alt="Industry 4.0 Smart Manufacturing — UNIDO" width="78%" />
@@ -388,7 +388,7 @@
 </details>
 
 <details>
-  <summary><strong>08 / 11 · Quality Management (ISO 9001:2015 &amp; TQM)</strong> — <em>UNIDO · ID: nHx6XoCst5</em></summary>
+  <summary><sub>08</sub> &nbsp;<strong>Quality Management (ISO 9001:2015 &amp; TQM)</strong> — <em>UNIDO · ID: nHx6XoCst5</em></summary>
   <br />
   <div align="center">
     <img src="https://ghassenbrh.me/assets/certs/unido-quality.png" alt="Quality Management (ISO 9001:2015 & TQM)" width="78%" />
@@ -397,7 +397,7 @@
 </details>
 
 <details>
-  <summary><strong>09 / 11 · Google AI Essentials Specialization</strong> — <em>Google · Coursera · ID: E8Q0LV60VUJV</em></summary>
+  <summary><sub>09</sub> &nbsp;<strong>Google AI Essentials Specialization</strong> — <em>Google · Coursera · ID: E8Q0LV60VUJV</em></summary>
   <br />
   <div align="center">
     <img src="https://ghassenbrh.me/assets/certs/google-ai.png" alt="Google AI Essentials Specialization" width="78%" />
@@ -406,7 +406,7 @@
 </details>
 
 <details>
-  <summary><strong>10 / 11 · CyberForge Cybersecurity Training &amp; CTF</strong> — <em>ENSIT · U.S. Embassy in Tunisia</em></summary>
+  <summary><sub>10</sub> &nbsp;<strong>CyberForge Cybersecurity Training &amp; CTF</strong> — <em>ENSIT · U.S. Embassy in Tunisia</em></summary>
   <br />
   <div align="center">
     <img src="https://ghassenbrh.me/assets/certs/ensit-cyberforge.png" alt="CyberForge Cybersecurity Training & CTF" width="78%" />
@@ -415,7 +415,7 @@
 </details>
 
 <details>
-  <summary><strong>11 / 11 · Odoo Integrated Production Systems (ERP / MES)</strong> — <em>ENSIT · Smart Manufacturing</em></summary>
+  <summary><sub>11</sub> &nbsp;<strong>Odoo Integrated Production Systems (ERP / MES)</strong> — <em>ENSIT · Smart Manufacturing</em></summary>
   <br />
   <div align="center">
     <img src="https://ghassenbrh.me/assets/certs/ensit-odoo-mes.jpg" alt="Odoo Integrated Production Systems (ERP / MES)" width="78%" />
@@ -432,7 +432,7 @@
 
 ---
 
-## `06` · GitHub Activity & Contact
+## 06 / GitHub Activity & Contact
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ghassenbrh&bg_color=08090c&color=c8cdd6&line=f59e0b&point=14b8a6&area=true&area_color=f59e0b&hide_border=true" width="100%" alt="Contribution Graph" />
